@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Devi Fadillah — Portfolio & Creative Works</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600;1,700&family=JetBrains+Mono:wght@500;600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <script src="https://unpkg.com/typed.js@2.0.15/dist/typed.umd.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+
+  <!-- Tekstur Grain Halus Editorial -->
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- Efek Cahaya & Cincin Kursor Elegan (Desktop) -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- ================= INTRO ANIMATION ================= -->
+  <div id="intro">
+    <div class="intro-bg"></div>
+    <div class="circle"></div>
+    <div class="glow glow1"></div>
+    <div class="glow glow2"></div>
+    <div class="intro-content">
+      <div class="intro-monogram">DF</div>
+      <span class="intro-tag">PORTFOLIO &bull; 2026</span>
+      <h1 class="hello">你好!</h1>
+      <div class="line-box">
+        <div class="line"></div>
+      </div>
+      <h1 class="myname">
+        Welcome
+        <span>to My Creative Space</span>
+      </h1>
+    </div>
+  </div>
+  <!-- ================= END INTRO ================= -->
+
+  <!-- FLOATING GLASS NAVBAR -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+
+      <a href="#home" class="logo">Devi<span>.</span></a>
+
+      <nav class="navbar" id="navbar">
+        <a href="#home" class="active">Home</a>
+        <a href="#tentang">About</a>
+        <a href="#pendidikan">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#project">Project</a>
+        <a href="#sertif">Certificate</a>
+        <a href="#kontak" class="nav-cta">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Ganti Tema Warna" title="Ganti Tema Terang / Gelap">
+          <i class='bx bx-moon'></i>
+        </button>
+        <button class="menu-toggle" id="menu-icon" aria-label="Toggle Menu">
+          <i class='bx bx-menu'></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="website">
+    <!-- HOME SECTION (EDITORIAL SPLIT SHOWCASE) -->
+    <section class="home" id="home">
+      <div class="bg-grid-pattern"></div>
+      <div class="aurora-mesh" aria-hidden="true"></div>
+      <div class="floating-blob blob-1"></div>
+      <div class="floating-blob blob-2"></div>
+
+      <!-- Bingkai Garis Editorial Halus -->
+      <div class="hero-editorial-frame" aria-hidden="true">
+        <span class="corner-ornament top-left">&#10022;</span>
+        <span class="corner-ornament top-right">&#10022;</span>
+        <span class="corner-ornament bottom-left">&#10022;</span>
+        <span class="corner-ornament bottom-right">&#10022;</span>
+      </div>
+
+      <div class="home-container">
+        <!-- Left Column: Editorial Typography & Actions -->
+        <div class="home-content">
+          <div class="status-pill hero-stagger" style="--stagger: 0.1s">
+            <span class="status-dot"></span>
+            <span>Available for Collaboration &amp; Creative Projects</span>
+          </div>
+
+          <div class="home-title hero-stagger" style="--stagger: 0.25s">
+            <p class="hero-kicker">Curated Digital &amp; Visual Works &mdash; Est. 2026</p>
+            <h1 class="outline">DEVI</h1>
+            <h2 class="solid shimmer-text">FADILLAH</h2>
+            <div class="title-ornament">
+              <span class="ornament-line"></span>
+              <i class='bx bxs-sparkle'></i>
+              <span class="ornament-line"></span>
+            </div>
+            <p class="typing-subtitle">I'm a <span class="text"></span></p>
+          </div>
+
+          <div class="home-actions hero-stagger" style="--stagger: 0.4s">
+            <button class="btn-box magnetic-btn" type="button" onclick="openCvModal()">
+              <i class='bx bx-file'></i> View My CV
+            </button>
+            <a href="#project" class="btn-outline magnetic-btn">
+              Explore Works <i class='bx bx-right-arrow-alt'></i>
+            </a>
+          </div>
+
+          <div class="home-sci hero-stagger" style="--stagger: 0.55s">
+            <a href="https://github.com/devifadillah1001" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+              <i class='bx bxl-github'></i>
+            </a>
+            <a href="https://www.instagram.com/dvfdllh_0110?igsh=MXN2eTFrbjVhYTNvZQ==" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+              <i class='bx bxl-instagram'></i>
+            </a>
+            <a href="https://www.youtube.com/@devifadillah419" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube">
+              <i class='bx bxl-youtube'></i>
+            </a>
+            <a href="https://www.tiktok.com/@devifadillah5?_r=1&_t=ZS-977gkVdWmgP" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok">
+              <i class='bx bxl-tiktok'></i>
+            </a>
+            <a href="https://www.linkedin.com/in/devi-fadillah-a28414428?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+              <i class='bx bxl-linkedin'></i>
+            </a>
+            <a href="https://www.duolingo.com/profile/DeviFadill3?via=share_profile_link" target="_blank" rel="noopener noreferrer" aria-label="Duolingo" title="Duolingo">
+              <img src="https://cdn.simpleicons.org/duolingo/3b2923" alt="Duolingo" class="duolingo-icon">
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Editorial Arch Portrait Showcase -->
+        <div class="home-visual hero-stagger" style="--stagger: 0.35s">
+          <div class="hero-arch-wrapper">
+            <div class="arch-glow"></div>
+            <div class="arch-orbit-ring"></div>
+            <div class="arch-frame">
+              <img src="foto.jpeg" alt="Devi Fadillah Portrait">
+              <div class="arch-caption">
+                <span>MEDAN &bull; INDONESIA</span>
+                <strong>INFORMATICS '25</strong>
+              </div>
+            </div>
+
+            <div class="hero-float-card top-card">
+              <i class='bx bx-code-curly'></i>
+              <div>
+                <strong>Web Developer</strong>
+                <span>HTML &bull; CSS &bull; JS</span>
+              </div>
+            </div>
+
+            <div class="hero-float-card bottom-card">
+              <i class='bx bxs-palette'></i>
+              <div>
+                <strong>Graphic Designer</strong>
+                <span>Photoshop &bull; Vector</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#tentang" class="scroll-indicator" aria-label="Scroll ke bawah">
+        <span>Scroll</span>
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+      </a>
+    </section>
+
+    <!-- KINETIC MARQUEE RIBBON -->
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee-track">
+        <span>WEB DEVELOPMENT</span>
+        <i class='bx bxs-sparkle'></i>
+        <span>GRAPHIC DESIGN</span>
+        <i class='bx bxs-sparkle'></i>
+        <span>VECTOR ILLUSTRATION</span>
+        <i class='bx bxs-sparkle'></i>
+        <span>UI / UX &amp; LAYOUT</span>
+        <i class='bx bxs-sparkle'></i>
+        <span>INFORMATICS STUDENT</span>
+        <i class='bx bxs-sparkle'></i>
+        <span>WEB DEVELOPMENT</span>
+        <i class='bx bxs-sparkle'></i>
+        <span>GRAPHIC DESIGN</span>
+        <i class='bx bxs-sparkle'></i>
+        <span>VECTOR ILLUSTRATION</span>
+        <i class='bx bxs-sparkle'></i>
+        <span>UI / UX &amp; LAYOUT</span>
+        <i class='bx bxs-sparkle'></i>
+        <span>INFORMATICS STUDENT</span>
+        <i class='bx bxs-sparkle'></i>
+      </div>
+    </div>
+
+    <!-- MODAL POPUP CV -->
+    <div id="cvModal" class="cv-modal" onclick="closeCvOutside(event)">
+      <div class="cv-modal-content">
+        <button class="close-modal" type="button" onclick="closeCvModal()" aria-label="Tutup CV">&times;</button>
+        <img src="CV Devi.jpeg" alt="CV Devi Fadillah">
+      </div>
+    </div>
+
+    <!-- ABOUT SECTION (MODERN BENTO GRID) -->
+    <section class="about" id="tentang">
+      <div class="section-header reveal">
+        <span class="section-tag">01 // Introduction</span>
+        <h2 class="heading">About <span>Me</span></h2>
+        <div class="header-divider"><span></span><i class='bx bxs-diamond'></i><span></span></div>
+      </div>
+
+      <div class="bento-about">
+        <!-- Bento Card 1: Portrait -->
+        <div class="bento-card bento-photo tilt-card reveal-left">
+          <div class="img-frame">
+            <div class="img-halo"></div>
+            <div class="img-ring">
+              <img src="foto.jpeg" alt="Foto Devi Fadillah">
+            </div>
+            <div class="floating-badge">
+              <i class='bx bxs-badge-check'></i>
+              <div>
+                <strong>Informatics</strong>
+                <span>Satya Terra Bhinneka</span>
+              </div>
+            </div>
+          </div>
+          <div class="photo-meta">
+            <span><i class='bx bx-map-pin'></i> Medan, Indonesia</span>
+            <span><i class='bx bx-globe'></i> ID &bull; EN &bull; ZH</span>
+          </div>
+        </div>
+
+        <!-- Bento Card 2: Narrative Bio -->
+        <div class="bento-card bento-bio reveal-right">
+          <div class="bio-eyebrow">
+            <span class="mono-tag">PROFILE DOSSIER</span>
+            <span class="bio-pill">&#10022; Disciplined &amp; Creative</span>
+          </div>
+          <h3 class="about-lead">Membangun solusi digital yang <em>estetis</em> dan fungsional.</h3>
+          <p>Halo, Saya adalah Devi Fadillah, mahasiswa Program Studi Informatika di Universitas Satya Terra Bhinneka. Saya memiliki minat dalam bidang teknologi informasi, desain Grafis menggunakan Photoshop, dan pengembangan website. Saya merupakan pribadi yang disiplin, bertanggung jawab, serta memiliki semangat belajar yang tinggi. Saya senang mempelajari hal-hal baru dan terus mengembangkan kemampuan baik secara akademik maupun non-akademik. Melalui pendidikan dan berbagai pelatihan yang telah saya ikuti, saya berupaya meningkatkan keterampilan untuk mempersiapkan diri menghadapi dunia kerja profesional.</p>
+
+          <div class="bio-highlights">
+            <div class="highlight-chip"><i class='bx bx-code-alt'></i> Frontend Web</div>
+            <div class="highlight-chip"><i class='bx bx-palette'></i> Visual &amp; Vector Design</div>
+            <div class="highlight-chip"><i class='bx bx-book-content'></i> Editorial Layout</div>
+          </div>
+        </div>
+
+        <!-- Bento Card 3, 4, 5: Animated Stats -->
+        <div class="bento-card stat-card spotlight-card reveal-card">
+          <div class="stat-icon"><i class='bx bx-user-check'></i></div>
+          <div class="stat-top">
+            <span class="age-number counter-num" id="ageNumber" data-target="18">18</span>
+            <span class="age-plus">+</span>
+          </div>
+          <span class="stat-label">Tahun Usia</span>
+        </div>
+
+        <div class="bento-card stat-card spotlight-card reveal-card">
+          <div class="stat-icon"><i class='bx bx-layer'></i></div>
+          <div class="stat-top">
+            <span class="age-number counter-num" data-target="11">11</span>
+            <span class="age-plus">+</span>
+          </div>
+          <span class="stat-label">Karya &amp; Proyek</span>
+        </div>
+
+        <div class="bento-card stat-card spotlight-card reveal-card">
+          <div class="stat-icon"><i class='bx bx-award'></i></div>
+          <div class="stat-top">
+            <span class="age-number counter-num" data-target="14">14</span>
+            <span class="age-plus">+</span>
+          </div>
+          <span class="stat-label">Sertifikat Resmi</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION SECTION (ANIMATED TIMELINE) ================= -->
+    <section class="education" id="pendidikan">
+      <div class="section-header reveal">
+        <span class="section-tag">02 // Academic Journey</span>
+        <h2 class="heading">My <span>Education</span></h2>
+        <div class="header-divider"><span></span><i class='bx bxs-diamond'></i><span></span></div>
+      </div>
+
+      <div class="education-timeline" id="eduTimeline">
+        <div class="timeline-line-bg"></div>
+        <div class="timeline-line-progress" id="timelineProgress"></div>
+
+        <!-- SD -->
+        <div class="education-item" style="--delay: 0.1s">
+          <div class="edu-dot"><span class="dot-ping"></span></div>
+          <div class="edu-card spotlight-card">
+            <div class="edu-header">
+              <span class="edu-date"><i class='bx bx-calendar'></i> 2016 - 2021</span>
+              <span class="edu-badge">Sekolah Dasar</span>
+            </div>
+            <h3>SD NEGERI 060948</h3>
+            <p class="edu-desc">Menyelesaikan pendidikan dasar dengan fokus pada pembentukan karakter, kedisiplinan, serta penguasaan dasar literasi dan numerasi.</p>
+          </div>
+        </div>
+
+        <!-- SMP -->
+        <div class="education-item" style="--delay: 0.2s">
+          <div class="edu-dot"><span class="dot-ping"></span></div>
+          <div class="edu-card spotlight-card">
+            <div class="edu-header">
+              <span class="edu-date"><i class='bx bx-calendar'></i> 2021 - 2023</span>
+              <span class="edu-badge">Sekolah Menengah Pertama</span>
+            </div>
+            <h3>SMP NEGERI 5 MEDAN</h3>
+            <p class="edu-desc">Aktif dalam kegiatan akademik dan mulai mengembangkan ketertarikan pada bidang teknologi komputer serta kreativitas visual.</p>
+          </div>
+        </div>
+
+        <!-- SMA -->
+        <div class="education-item" style="--delay: 0.3s">
+          <div class="edu-dot"><span class="dot-ping"></span></div>
+          <div class="edu-card spotlight-card">
+            <div class="edu-header">
+              <span class="edu-date"><i class='bx bx-calendar'></i> 2023 - 2025</span>
+              <span class="edu-badge">Sekolah Menengah Atas</span>
+            </div>
+            <h3>SMA NEGERI 9 MEDAN</h3>
+            <p class="edu-desc">Memperdalam kemampuan analisis, desain grafis, serta aktif mengikuti berbagai kompetisi dan pelatihan pengembangan diri.</p>
+          </div>
+        </div>
+
+        <!-- KULIAH -->
+        <div class="education-item active-edu" style="--delay: 0.4s">
+          <div class="edu-dot"><span class="dot-ping"></span></div>
+          <div class="edu-card spotlight-card">
+            <div class="edu-header">
+              <span class="edu-date"><i class='bx bx-calendar'></i> 2025 - Sekarang</span>
+              <span class="edu-badge current">&#10022; Mahasiswa Aktif</span>
+            </div>
+            <h3>S1 INFORMATIKA</h3>
+            <p class="edu-campus"><i class='bx bxs-graduation'></i> UNIVERSITAS SATYA TERRA BHINNEKA</p>
+            <p class="edu-desc">Menempuh pendidikan tinggi di bidang Informatika dengan fokus pada pengembangan website modern, pemrograman, dan desain UI/UX.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- =============== END EDUCATION =============== -->
+
+    <!-- SKILLS SECTION -->
+    <section class="skills" id="skills">
+      <div class="section-header reveal">
+        <span class="section-tag">03 // Capabilities</span>
+        <h2 class="heading">My <span>Skills</span></h2>
+        <div class="header-divider"><span></span><i class='bx bxs-diamond'></i><span></span></div>
+      </div>
+
+      <div class="skills-container">
+        <div class="skills-box spotlight-card tilt-card reveal-card">
+          <span class="skill-category-tag">Frontend</span>
+          <div class="logo-group">
+            <img src="html.png" alt="HTML">
+            <img src="css.png" alt="CSS">
+            <img src="javascript.png" alt="JavaScript">
+          </div>
+          <h3>Pengembangan Website</h3>
+          <p>HTML, CSS, JavaScript</p>
+          <div class="skill-meter"><span style="width: 92%"></span></div>
+        </div>
+
+        <div class="skills-box spotlight-card tilt-card reveal-card">
+          <span class="skill-category-tag">Raster &amp; Photo</span>
+          <div class="logo-group">
+            <img src="photoshop.png" alt="Photoshop">
+          </div>
+          <h3>Desain Grafis dan Pengelolahan Foto</h3>
+          <p>Adobe Photoshop CS 4</p>
+          <div class="skill-meter"><span style="width: 90%"></span></div>
+        </div>
+
+        <div class="skills-box spotlight-card tilt-card reveal-card">
+          <span class="skill-category-tag">Vector Art</span>
+          <div class="logo-group">
+            <img src="logo-ilustrator.png" alt="Illustrator">
+            <img src="corelDRAW.png" alt="CorelDRAW">
+          </div>
+          <h3>Desain Grafis Berbasis Vektor</h3>
+          <p>Adobe Illustrator CS &bull; CorelDRAW X4</p>
+          <div class="skill-meter"><span style="width: 94%"></span></div>
+        </div>
+
+        <div class="skills-box spotlight-card tilt-card reveal-card">
+          <span class="skill-category-tag">Editorial</span>
+          <div class="logo-group">
+            <img src="indesign.png" alt="InDesign">
+          </div>
+          <h3>Tata Letak dan Desain Publikasi</h3>
+          <p>Adobe InDesign CS 4</p>
+          <div class="skill-meter"><span style="width: 86%"></span></div>
+        </div>
+
+        <div class="skills-box spotlight-card tilt-card reveal-card">
+          <span class="skill-category-tag">Workspace</span>
+          <div class="logo-group">
+            <img src="visualstudiocode.jpeg" alt="VS Code">
+          </div>
+          <h3>Development Tools</h3>
+          <p>Visual Studio Code</p>
+          <div class="skill-meter"><span style="width: 90%"></span></div>
+        </div>
+
+        <div class="skills-box spotlight-card tilt-card reveal-card">
+          <span class="skill-category-tag">Communication</span>
+          <div class="logo-group">
+            <img src="inggris.png" alt="English">
+            <img src="china.jpeg" alt="Mandarin">
+          </div>
+          <h3>Language</h3>
+          <p>English, Mandarin</p>
+          <div class="skill-meter"><span style="width: 85%"></span></div>
+        </div>
+
+        <div class="skills-box spotlight-card tilt-card reveal-card">
+          <span class="skill-category-tag">Analytics</span>
+          <div class="logo-group">
+            <img src="spss-logo.jpg" alt="SPSS">
+          </div>
+          <h3>IBM SPSS</h3>
+          <p>Statistika Komputasi</p>
+          <div class="skill-meter"><span style="width: 84%"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT SECTION -->
+    <section class="project" id="project">
+      <div class="section-header reveal">
+        <span class="section-tag">04 // Selected Showcase</span>
+        <h2 class="heading">My <span>Project</span></h2>
+        <div class="header-divider"><span></span><i class='bx bxs-diamond'></i><span></span></div>
+      </div>
+
+      <!-- Filter Kategori Interaktif -->
+      <div class="project-filters reveal">
+        <button class="filter-btn active" data-filter="all">Semua (11)</button>
+        <button class="filter-btn" data-filter="web">Web Development</button>
+        <button class="filter-btn" data-filter="photoshop">Photoshop</button>
+        <button class="filter-btn" data-filter="vector">Illustrator &amp; Corel</button>
+        <button class="filter-btn" data-filter="indesign">InDesign</button>
+      </div>
+
+      <div class="instagram-project" id="projectGrid">
+        <!-- CARD 1 -->
+        <div class="insta-card tilt-card reveal-card" data-category="vector" data-src="lomba corel.jpg" data-title="Desain Poster Kompetisi" data-badge="CorelDRAW X4">
+          <div class="insta-top">
+            <div class="profile">
+              <div class="profile-circle">DF</div>
+              <div class="profile-meta">
+                <span>CorelDRAW</span>
+                <small>Vector Competition</small>
+              </div>
+            </div>
+            <button class="card-expand-btn" type="button" onclick="openGalleryItem(this)" title="Lihat Detail">
+              <i class='bx bx-fullscreen'></i>
+            </button>
+          </div>
+          <div class="img-zoom-wrap" ondblclick="triggerHeartBurst(this)">
+            <img src="lomba corel.jpg" alt="Project CorelDRAW" onclick="openGalleryItem(this)">
+            <div class="card-sheen"></div>
+            <i class='bx bxs-heart heart-burst'></i>
+          </div>
+          <div class="insta-caption">
+            <strong>Desain Poster Kompetisi</strong>
+          </div>
+          <div class="insta-icons">
+            <div class="left-icons">
+              <i class='bx bx-heart like-btn' title="Suka"></i>
+              <i class='bx bx-message-rounded' onclick="openGalleryItem(this)" title="Detail"></i>
+              <i class='bx bx-send share-btn' title="Salin Tautan"></i>
+            </div>
+            <i class='bx bx-bookmark save-btn' title="Simpan"></i>
+          </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="insta-card tilt-card reveal-card" data-category="vector" data-src="seee.jpg" data-title="Ilustrasi Vektor Kreatif" data-badge="CorelDRAW X4">
+          <div class="insta-top">
+            <div class="profile">
+              <div class="profile-circle">DF</div>
+              <div class="profile-meta">
+                <span>CorelDRAW</span>
+                <small>Vector Graphic</small>
+              </div>
+            </div>
+            <button class="card-expand-btn" type="button" onclick="openGalleryItem(this)" title="Lihat Detail">
+              <i class='bx bx-fullscreen'></i>
+            </button>
+          </div>
+          <div class="img-zoom-wrap" ondblclick="triggerHeartBurst(this)">
+            <img src="seee.jpg" alt="Project CorelDRAW 2" onclick="openGalleryItem(this)">
+            <div class="card-sheen"></div>
+            <i class='bx bxs-heart heart-burst'></i>
+          </div>
+          <div class="insta-caption">
+            <strong>Ilustrasi Vektor Kreatif</strong>
+          </div>
+          <div class="insta-icons">
+            <div class="left-icons">
+              <i class='bx bx-heart like-btn' title="Suka"></i>
+              <i class='bx bx-message-rounded' onclick="openGalleryItem(this)" title="Detail"></i>
+              <i class='bx bx-send share-btn' title="Salin Tautan"></i>
+            </div>
+            <i class='bx bx-bookmark save-btn' title="Simpan"></i>
+          </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="insta-card tilt-card reveal-card" data-category="vector" data-src="ilustrator.png" data-title="Digital Vector Artwork" data-badge="Adobe Illustrator CS">
+          <div class="insta-top">
+            <div class="profile">
+              <div class="profile-circle">DF</div>
+              <div class="profile-meta">
+                <span>Illustrator</span>
+                <small>Digital Vector</small>
+              </div>
+            </div>
+            <button class="card-expand-btn" type="button" onclick="openGalleryItem(this)" title="Lihat Detail">
+              <i class='bx bx-fullscreen'></i>
+            </button>
+          </div>
+          <div class="img-zoom-wrap" ondblclick="triggerHeartBurst(this)">
+            <img src="ilustrator.png" alt="Project Illustrator" onclick="openGalleryItem(this)">
+            <div class="card-sheen"></div>
+            <i class='bx bxs-heart heart-burst'></i>
+          </div>
+          <div class="insta-caption">
+            <strong>Digital Vector Artwork</strong>
+          </div>
+          <div class="insta-icons">
+            <div class="left-icons">
+              <i class='bx bx-heart like-btn' title="Suka"></i>
+              <i class='bx bx-message-rounded' onclick="openGalleryItem(this)" title="Detail"></i>
+              <i class='bx bx-send share-btn' title="Salin Tautan"></i>
+            </div>
+            <i class='bx bx-bookmark save-btn' title="Simpan"></i>
+          </div>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="insta-card tilt-card reveal-card" data-category="photoshop" data-src="Kotak.png" data-title="Komposisi &amp; Manipulasi Visual" data-badge="Adobe Photoshop CS4">
+          <div class="insta-top">
+            <div class="profile">
+              <div class="profile-circle">DF</div>
+              <div class="profile-meta">
+                <span>Photoshop</span>
+                <small>Photo Manipulation</small>
+              </div>
+            </div>
+            <button class="card-expand-btn" type="button" onclick="openGalleryItem(this)" title="Lihat Detail">
+              <i class='bx bx-fullscreen'></i>
+            </button>
+          </div>
+          <div class="img-zoom-wrap" ondblclick="triggerHeartBurst(this)">
+            <img src="Kotak.png" alt="Project Photoshop" onclick="openGalleryItem(this)">
+            <div class="card-sheen"></div>
+            <i class='bx bxs-heart heart-burst'></i>
+          </div>
+          <div class="insta-caption">
+            <strong>Komposisi &amp; Manipulasi Visual</strong>
+          </div>
+          <div class="insta-icons">
+            <div class="left-icons">
+              <i class='bx bx-heart like-btn' title="Suka"></i>
+              <i class='bx bx-message-rounded' onclick="openGalleryItem(this)" title="Detail"></i>
+              <i class='bx bx-send share-btn' title="Salin Tautan"></i>
+            </div>
+            <i class='bx bx-bookmark save-btn' title="Simpan"></i>
+          </div>
+        </div>
+
+        <!-- CARD 5 -->
+        <div class="insta-card tilt-card reveal-card" data-category="vector" data-src="mario.png" data-title="Ilustrasi Karakter Vektor" data-badge="Adobe Illustrator CS">
+          <div class="insta-top">
+            <div class="profile">
+              <div class="profile-circle">DF</div>
+              <div class="profile-meta">
+                <span>Illustrator</span>
+                <small>Character Art</small>
+              </div>
+            </div>
+            <button class="card-expand-btn" type="button" onclick="openGalleryItem(this)" title="Lihat Detail">
+              <i class='bx bx-fullscreen'></i>
+            </button>
+          </div>
+          <div class="img-zoom-wrap" ondblclick="triggerHeartBurst(this)">
+            <img src="mario.png" alt="Project Mario" onclick="openGalleryItem(this)">
+            <div class="card-sheen"></div>
+            <i class='bx bxs-heart heart-burst'></i>
+          </div>
+          <div class="insta-caption">
+            <strong>Ilustrasi Karakter Vektor</strong>
+          </div>
+          <div class="insta-icons">
+            <div class="left-icons">
+              <i class='bx bx-heart like-btn' title="Suka"></i>
+              <i class='bx bx-message-rounded' onclick="openGalleryItem(this)" title="Detail"></i>
+              <i class='bx bx-send share-btn' title="Salin Tautan"></i>
+            </div>
+            <i class='bx bx-bookmark save-btn' title="Simpan"></i>
+          </div>
+        </div>
+
+        <!-- CARD 6 -->
+        <div class="insta-card tilt-card reveal-card" data-category="indesign" data-src="mobil.png" data-title="Tata Letak &amp; Publikasi Majalah" data-badge="Adobe InDesign CS4">
+          <div class="insta-top">
+            <div class="profile">
+              <div class="profile-circle">DF</div>
+              <div class="profile-meta">
+                <span>InDesign</span>
+                <small>Editorial Layout</small>
+              </div>
+            </div>
+            <button class="card-expand-btn" type="button" onclick="openGalleryItem(this)" title="Lihat Detail">
+              <i class='bx bx-fullscreen'></i>
+            </button>
+          </div>
+          <div class="img-zoom-wrap" ondblclick="triggerHeartBurst(this)">
+            <img src="mobil.png" alt="Project InDesign" onclick="openGalleryItem(this)">
+            <div class="card-sheen"></div>
+            <i class='bx bxs-heart heart-burst'></i>
+          </div>
+          <div class="insta-caption">
+            <strong>Tata Letak &amp; Publikasi Majalah</strong>
+          </div>
+          <div class="insta-icons">
+            <div class="left-icons">
+              <i class='bx bx-heart like-btn' title="Suka"></i>
+              <i class='bx bx-message-rounded' onclick="openGalleryItem(this)" title="Detail"></i>
+              <i class='bx bx-send share-btn' title="Salin Tautan"></i>
+            </div>
+            <i class='bx bx-bookmark save-btn' title="Simpan"></i>
+          </div>
+        </div>
+
+        <!-- CARD 7 -->
+        <div class="insta-card tilt-card reveal-card" data-category="photoshop" data-src="Design Baju.png" data-title="Desain &amp; Mockup Apparel" data-badge="Adobe Photoshop CS4">
+          <div class="insta-top">
+            <div class="profile">
+              <div class="profile-circle">DF</div>
+              <div class="profile-meta">
+                <span>Photoshop</span>
+                <small>Apparel Mockup</small>
+              </div>
+            </div>
+            <button class="card-expand-btn" type="button" onclick="openGalleryItem(this)" title="Lihat Detail">
+              <i class='bx bx-fullscreen'></i>
+            </button>
+          </div>
+          <div class="img-zoom-wrap" ondblclick="triggerHeartBurst(this)">
+            <img src="Design Baju.png" alt="Design Baju" onclick="openGalleryItem(this)">
+            <div class="card-sheen"></div>
+            <i class='bx bxs-heart heart-burst'></i>
+          </div>
+          <div class="insta-caption">
+            <strong>Desain &amp; Mockup Apparel</strong>
+          </div>
+          <div class="insta-icons">
+            <div class="left-icons">
+              <i class='bx bx-heart like-btn' title="Suka"></i>
+              <i class='bx bx-message-rounded' onclick="openGalleryItem(this)" title="Detail"></i>
+              <i class='bx bx-send share-btn' title="Salin Tautan"></i>
+            </div>
+            <i class='bx bx-bookmark save-btn' title="Simpan"></i>
+          </div>
+        </div>
+
+        <!-- CARD 8 -->
+        <div class="insta-card tilt-card reveal-card" data-category="web" data-src="Proyek.jpeg" data-title="Sistem Pendataan Orangutan Haven" data-badge="HTML, CSS &amp; JavaScript" data-url="https://devifadillah1001.github.io/Sistem-Pendataan-Orangutan-Haven_DeviFadillah_/">
+          <div class="insta-top">
+            <div class="profile">
+              <div class="profile-circle">DF</div>
+              <div class="profile-meta">
+                <span>Web Dev</span>
+                <small>Live Website</small>
+              </div>
+            </div>
+            <a class="card-expand-btn live-link-icon" href="https://devifadillah1001.github.io/Sistem-Pendataan-Orangutan-Haven_DeviFadillah_/" target="_blank" rel="noopener noreferrer" title="Buka Website Live">
+              <i class='bx bx-link-external'></i>
+            </a>
+          </div>
+          <div class="img-zoom-wrap" ondblclick="triggerHeartBurst(this)">
+            <img src="Proyek.jpeg" alt="Project Website Orangutan Haven" onclick="openGalleryItem(this)">
+            <div class="card-sheen"></div>
+            <i class='bx bxs-heart heart-burst'></i>
+          </div>
+          <div class="insta-caption">
+            <strong>Sistem Pendataan Orangutan Haven</strong>
+          </div>
+          <div class="insta-icons">
+            <div class="left-icons">
+              <i class='bx bx-heart like-btn' title="Suka"></i>
+              <i class='bx bx-message-rounded' onclick="openGalleryItem(this)" title="Detail"></i>
+              <i class='bx bx-send share-btn' data-url="https://devifadillah1001.github.io/Sistem-Pendataan-Orangutan-Haven_DeviFadillah_/" title="Salin Link Website"></i>
+            </div>
+            <i class='bx bx-bookmark save-btn' title="Simpan"></i>
+          </div>
+        </div>
+
+        <!-- CARD 9 -->
+        <div class="insta-card tilt-card reveal-card" data-category="vector" data-src="sketsa orang (1).png" data-title="Vector Portrait Illustration" data-badge="Adobe Illustrator CS">
+          <div class="insta-top">
+            <div class="profile">
+              <div class="profile-circle">DF</div>
+              <div class="profile-meta">
+                <span>Illustrator</span>
+                <small>Portrait Vector</small>
+              </div>
+            </div>
+            <button class="card-expand-btn" type="button" onclick="openGalleryItem(this)" title="Lihat Detail">
+              <i class='bx bx-fullscreen'></i>
+            </button>
+          </div>
+          <div class="img-zoom-wrap" ondblclick="triggerHeartBurst(this)">
+            <img src="sketsa orang (1).png" alt="Sketsa Orang" onclick="openGalleryItem(this)">
+            <div class="card-sheen"></div>
+            <i class='bx bxs-heart heart-burst'></i>
+          </div>
+          <div class="insta-caption">
+            <strong>Vector Portrait Illustration</strong>
+          </div>
+          <div class="insta-icons">
+            <div class="left-icons">
+              <i class='bx bx-heart like-btn' title="Suka"></i>
+              <i class='bx bx-message-rounded' onclick="openGalleryItem(this)" title="Detail"></i>
+              <i class='bx bx-send share-btn' title="Salin Tautan"></i>
+            </div>
+            <i class='bx bx-bookmark save-btn' title="Simpan"></i>
+          </div>
+        </div>
+
+        <!-- CARD 10 -->
+        <div class="insta-card tilt-card reveal-card" data-category="photoshop" data-src="bingkai.png" data-title="Desain Bingkai &amp; Retouching" data-badge="Adobe Photoshop CS4">
+          <div class="insta-top">
+            <div class="profile">
+              <div class="profile-circle">DF</div>
+              <div class="profile-meta">
+                <span>Photoshop</span>
+                <small>Digital Frame</small>
+              </div>
+            </div>
+            <button class="card-expand-btn" type="button" onclick="openGalleryItem(this)" title="Lihat Detail">
+              <i class='bx bx-fullscreen'></i>
+            </button>
+          </div>
+          <div class="img-zoom-wrap" ondblclick="triggerHeartBurst(this)">
+            <img src="bingkai.png" alt="Bingkai Photoshop" onclick="openGalleryItem(this)">
+            <div class="card-sheen"></div>
+            <i class='bx bxs-heart heart-burst'></i>
+          </div>
+          <div class="insta-caption">
+            <strong>Desain Bingkai &amp; Retouching</strong>
+          </div>
+          <div class="insta-icons">
+            <div class="left-icons">
+              <i class='bx bx-heart like-btn' title="Suka"></i>
+              <i class='bx bx-message-rounded' onclick="openGalleryItem(this)" title="Detail"></i>
+              <i class='bx bx-send share-btn' title="Salin Tautan"></i>
+            </div>
+            <i class='bx bx-bookmark save-btn' title="Simpan"></i>
+          </div>
+        </div>
+
+        <!-- CARD 11 -->
+        <div class="insta-card tilt-card reveal-card" data-category="web" data-src="StudyTerra.jpeg" data-title="Platform Edukasi StudyTerra" data-badge="Fullstack Web Application" data-url="https://studyterra-production.up.railway.app/">
+          <div class="insta-top">
+            <div class="profile">
+              <div class="profile-circle">DF</div>
+              <div class="profile-meta">
+                <span>StudyTerra</span>
+                <small>Live Web App</small>
+              </div>
+            </div>
+            <a class="card-expand-btn live-link-icon" href="https://studyterra-production.up.railway.app/" target="_blank" rel="noopener noreferrer" title="Buka Website Live">
+              <i class='bx bx-link-external'></i>
+            </a>
+          </div>
+          <div class="img-zoom-wrap" ondblclick="triggerHeartBurst(this)">
+            <img src="StudyTerra.jpeg" alt="Project Website StudyTerra" onclick="openGalleryItem(this)">
+            <div class="card-sheen"></div>
+            <i class='bx bxs-heart heart-burst'></i>
+          </div>
+          <div class="insta-caption">
+            <strong>Platform Edukasi StudyTerra</strong>
+          </div>
+          <div class="insta-icons">
+            <div class="left-icons">
+              <i class='bx bx-heart like-btn' title="Suka"></i>
+              <i class='bx bx-message-rounded' onclick="openGalleryItem(this)" title="Detail"></i>
+              <i class='bx bx-send share-btn' data-url="https://studyterra-production.up.railway.app/" title="Salin Link Website"></i>
+            </div>
+            <i class='bx bx-bookmark save-btn' title="Simpan"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATE SECTION -->
+    <section class="sertifikat" id="sertif">
+      <div class="section-header reveal">
+        <span class="section-tag">05 // Achievements</span>
+        <h2 class="heading">My <span>Certificate</span></h2>
+        <div class="header-divider"><span></span><i class='bx bxs-diamond'></i><span></span></div>
+      </div>
+
+      <!-- Search & Counter Bar -->
+      <div class="cert-toolbar reveal">
+        <div class="cert-search-box">
+          <i class='bx bx-search'></i>
+          <input type="text" id="certSearch" placeholder="Cari sertifikat (contoh: Excel, HSK, AI, KOSMIK)...">
+        </div>
+        <span class="cert-count-badge" id="certCount">Menampilkan 14 Sertifikat</span>
+      </div>
+
+      <div class="sertifikat-container" id="certGrid">
+        <div class="sertifikat-box tilt-card reveal-card" data-src="Sertifikat MOS-devi.jpeg" data-title="Microsoft Office Specialist - Excel 2019" data-badge="Official Certification" onclick="openGalleryItem(this)">
+          <div class="cert-img-wrap">
+            <img src="Sertifikat MOS-devi.jpeg" alt="MOS Excel">
+            <div class="cert-overlay"><i class='bx bx-zoom-in'></i> Lihat Sertifikat</div>
+          </div>
+          <div class="sertifikat-title">Microsoft Office Specialist - Excel 2019</div>
+        </div>
+
+        <div class="sertifikat-box tilt-card reveal-card" data-src="Sertifikat HSK1.jpeg" data-title="Certificate HSK 1" data-badge="Mandarin Proficiency" onclick="openGalleryItem(this)">
+          <div class="cert-img-wrap">
+            <img src="Sertifikat HSK1.jpeg" alt="HSK 1">
+            <div class="cert-overlay"><i class='bx bx-zoom-in'></i> Lihat Sertifikat</div>
+          </div>
+          <div class="sertifikat-title">Certificate HSK 1</div>
+        </div>
+
+        <div class="sertifikat-box tilt-card reveal-card" data-src="Sertifikat Apresiasi(1).jpeg" data-title="Talkshow Nasional Etika Menulis di Era Digital" data-badge="Certificate of Appreciation" onclick="openGalleryItem(this)">
+          <div class="cert-img-wrap">
+            <img src="Sertifikat Apresiasi(1).jpeg" alt="Talkshow Nasional">
+            <div class="cert-overlay"><i class='bx bx-zoom-in'></i> Lihat Sertifikat</div>
+          </div>
+          <div class="sertifikat-title">Talkshow Nasional Etika Menulis di Era Digital</div>
+        </div>
+
+        <div class="sertifikat-box tilt-card reveal-card" data-src="Sertifikat Apresiasi(2).jpeg" data-title="Workshop Literasi Terra" data-badge="Certificate of Appreciation" onclick="openGalleryItem(this)">
+          <div class="cert-img-wrap">
+            <img src="Sertifikat Apresiasi(2).jpeg" alt="Workshop Literasi">
+            <div class="cert-overlay"><i class='bx bx-zoom-in'></i> Lihat Sertifikat</div>
+          </div>
+          <div class="sertifikat-title">Workshop Literasi Terra</div>
+        </div>
+
+        <div class="sertifikat-box tilt-card reveal-card" data-src="Sertifikat .jpeg" data-title="Victory Education Center" data-badge="Course Certificate" onclick="openGalleryItem(this)">
+          <div class="cert-img-wrap">
+            <img src="Sertifikat .jpeg" alt="Victory Education Center">
+            <div class="cert-overlay"><i class='bx bx-zoom-in'></i> Lihat Sertifikat</div>
+          </div>
+          <div class="sertifikat-title">Victory Education Center</div>
+        </div>
+
+        <div class="sertifikat-box tilt-card reveal-card" data-src="Bridging Cultures in the Digital Era, An Internasional Talk on AI Governance and Society.jpeg" data-title="AI Governance and Society" data-badge="International Talk" onclick="openGalleryItem(this)">
+          <div class="cert-img-wrap">
+            <img src="Bridging Cultures in the Digital Era, An Internasional Talk on AI Governance and Society.jpeg" alt="AI Governance">
+            <div class="cert-overlay"><i class='bx bx-zoom-in'></i> Lihat Sertifikat</div>
+          </div>
+          <div class="sertifikat-title">AI Governance and Society</div>
+        </div>
+
+        <div class="sertifikat-box tilt-card reveal-card" data-src="SDGs101.jpeg" data-title="SDGs 101" data-badge="Sustainability Certificate" onclick="openGalleryItem(this)">
+          <div class="cert-img-wrap">
+            <img src="SDGs101.jpeg" alt="SDGs 101">
+            <div class="cert-overlay"><i class='bx bx-zoom-in'></i> Lihat Sertifikat</div>
+          </div>
+          <div class="sertifikat-title">SDGs 101</div>
+        </div>
+
+        <div class="sertifikat-box tilt-card reveal-card" data-src="Pelayanan Kesehatan.jpeg" data-title="Pelayanan Kesehatan" data-badge="Training Certificate" onclick="openGalleryItem(this)">
+          <div class="cert-img-wrap">
+            <img src="Pelayanan Kesehatan.jpeg" alt="Pelayanan Kesehatan">
+            <div class="cert-overlay"><i class='bx bx-zoom-in'></i> Lihat Sertifikat</div>
+          </div>
+          <div class="sertifikat-title">Pelayanan Kesehatan</div>
+        </div>
+
+        <div class="sertifikat-box tilt-card reveal-card" data-src="Bahasa Inggris.jpeg" data-title="Bahasa Inggris" data-badge="Language Certificate" onclick="openGalleryItem(this)">
+          <div class="cert-img-wrap">
+            <img src="Bahasa Inggris.jpeg" alt="Bahasa Inggris">
+            <div class="cert-overlay"><i class='bx bx-zoom-in'></i> Lihat Sertifikat</div>
+          </div>
+          <div class="sertifikat-title">Bahasa Inggris</div>
+        </div>
+
+        <div class="sertifikat-box tilt-card reveal-card" data-src="Belajar Dasar AI.jpeg" data-title="Belajar Dasar AI" data-badge="Artificial Intelligence" onclick="openGalleryItem(this)">
+          <div class="cert-img-wrap">
+            <img src="Belajar Dasar AI.jpeg" alt="Belajar Dasar AI">
+            <div class="cert-overlay"><i class='bx bx-zoom-in'></i> Lihat Sertifikat</div>
+          </div>
+          <div class="sertifikat-title">Belajar Dasar AI</div>
+        </div>
+
+        <div class="sertifikat-box tilt-card reveal-card" data-src="Introduction to Financial Literacy.jpeg" data-title="Pengantar Literasi Keuangan" data-badge="Financial Literacy" onclick="openGalleryItem(this)">
+          <div class="cert-img-wrap">
+            <img src="Introduction to Financial Literacy.jpeg" alt="Financial Literacy">
+            <div class="cert-overlay"><i class='bx bx-zoom-in'></i> Lihat Sertifikat</div>
+          </div>
+          <div class="sertifikat-title">Pengantar Literasi Keuangan</div>
+        </div>
+
+        <div class="sertifikat-box tilt-card reveal-card" data-src="Kosmik.png" data-title="Kompetisi Sains Indonesia Merdeka (KOSMIK) 2026 Bahasa Inggris" data-badge="Competition Achievement" onclick="openGalleryItem(this)">
+          <div class="cert-img-wrap">
+            <img src="Kosmik.png" alt="KOSMIK 2026">
+            <div class="cert-overlay"><i class='bx bx-zoom-in'></i> Lihat Sertifikat</div>
+          </div>
+          <div class="sertifikat-title">Kompetisi Sains Indonesia Merdeka (KOSMIK) 2026 Bahasa Inggris</div>
+        </div>
+
+        <div class="sertifikat-box tilt-card reveal-card" data-src="DEVI FADILLAH.jpeg" data-title="ST Bhinneka BookTalk x Media Kita : Bedah Buku &quot;Kita Gak Sepenting Itu&quot;" data-badge="Literacy Event" onclick="openGalleryItem(this)">
+          <div class="cert-img-wrap">
+            <img src="DEVI FADILLAH.jpeg" alt="ST Bhinneka BookTalk">
+            <div class="cert-overlay"><i class='bx bx-zoom-in'></i> Lihat Sertifikat</div>
+          </div>
+          <div class="sertifikat-title">ST Bhinneka BookTalk x Media Kita : Bedah Buku "Kita Gak Sepenting Itu"</div>
+        </div>
+
+        <div class="sertifikat-box tilt-card reveal-card" data-src="Mini Class Microsoft Word.png" data-title="Pelatihan Microsoft Word" data-badge="Productivity Skill" onclick="openGalleryItem(this)">
+          <div class="cert-img-wrap">
+            <img src="Mini Class Microsoft Word.png" alt="Microsoft Word">
+            <div class="cert-overlay"><i class='bx bx-zoom-in'></i> Lihat Sertifikat</div>
+          </div>
+          <div class="sertifikat-title">Pelatihan Microsoft Word</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- UNIFIED GALLERY LIGHTBOX MODAL (WITH SLIDE CONTROLS) -->
+    <div class="lightbox-modal" id="lightboxModal" onclick="closeLightboxOutside(event)">
+      <div class="lightbox-card">
+        <button class="close-lightbox" type="button" onclick="closeLightbox()" aria-label="Tutup Preview">&times;</button>
+
+        <button class="lightbox-nav prev" type="button" onclick="navigateGallery(-1)" aria-label="Sebelumnya">
+          <i class='bx bx-chevron-left'></i>
+        </button>
+        <button class="lightbox-nav next" type="button" onclick="navigateGallery(1)" aria-label="Berikutnya">
+          <i class='bx bx-chevron-right'></i>
+        </button>
+
+        <div class="lightbox-img-box">
+          <img id="lightboxImg" alt="Preview Karya">
+        </div>
+        <div class="lightbox-footer">
+          <div class="lightbox-meta">
+            <div class="lightbox-meta-top">
+              <span class="lightbox-badge" id="lightboxBadge">Showcase</span>
+              <span class="lightbox-counter" id="lightboxCounter">1 / 1</span>
+            </div>
+            <h3 id="lightboxTitle">Judul Karya</h3>
+          </div>
+          <a id="lightboxLink" href="#" target="_blank" rel="noopener noreferrer" class="lightbox-live-btn" style="display: none;">
+            Kunjungi Website <i class='bx bx-link-external'></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="kontak">
+      <div class="section-header reveal">
+        <span class="section-tag">06 // Get In Touch</span>
+        <h2 class="heading">Contact <span>Me!</span></h2>
+        <div class="header-divider"><span></span><i class='bx bxs-diamond'></i><span></span></div>
+      </div>
+
+      <div class="contact-container">
+        <div class="contact-info reveal-left">
+          <div class="info-item spotlight-card">
+            <i class='bx bxl-github'></i>
+            <div>
+              <span>GitHub</span>
+              <h3><a href="https://github.com/devifadillah1001" target="_blank" rel="noopener noreferrer">devifadillah1001</a></h3>
+            </div>
+          </div>
+          <div class="info-item spotlight-card">
+            <i class='bx bxl-tiktok'></i>
+            <div>
+              <span>TikTok</span>
+              <h3><a href="https://www.tiktok.com/@devifadillah5?_r=1&_t=ZS-977gkVdWmgP" target="_blank" rel="noopener noreferrer">Devi Yue</a></h3>
+            </div>
+          </div>
+          <div class="info-item email-info-card spotlight-card">
+            <i class='bx bx-envelope'></i>
+            <div class="email-text-wrap">
+              <span>Email</span>
+              <h3><a href="mailto:devifadillah419@gmail.com">devifadillah419@gmail.com</a></h3>
+            </div>
+            <button type="button" class="copy-email-btn" onclick="copyEmail()" title="Salin Alamat Email" aria-label="Salin Email">
+              <i class='bx bx-copy'></i>
+            </button>
+          </div>
+          <div class="info-item spotlight-card">
+            <i class='bx bxl-instagram'></i>
+            <div>
+              <span>Instagram</span>
+              <h3><a href="https://www.instagram.com/dvfdllh_0110?igsh=MXN2eTFrbjVhYTNvZQ==" target="_blank" rel="noopener noreferrer">@dvfdllh_0110</a></h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form reveal-right">
+          <form id="commentForm">
+            <div class="form-row">
+              <input type="text" name="name" placeholder="Nama Lengkap" required>
+              <input type="email" name="email" placeholder="Email Aktif" required>
+            </div>
+            <textarea name="message" placeholder="Tulis pesan atau ajakan kolaborasi di sini..." required></textarea>
+            <button type="submit" id="submitBtn">Kirim Pesan <i class='bx bx-send'></i></button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER PROFESIONAL -->
+    <footer class="footer">
+      <div class="footer-glow" aria-hidden="true"></div>
+      <div class="footer-content">
+        <a href="#home" class="footer-logo">Devi Fadillah<span>.</span></a>
+        <p class="footer-tagline">Crafted with precision &amp; creativity in Medan, Indonesia.</p>
+        <p class="footer-roles">Informatics Student &bull; Web Developer &bull; Graphic Designer</p>
+
+        <div class="footer-nav">
+          <a href="#home">Home</a>
+          <a href="#tentang">About</a>
+          <a href="#pendidikan">Education</a>
+          <a href="#skills">Skills</a>
+          <a href="#project">Project</a>
+          <a href="#sertif">Certificate</a>
+        </div>
+
+        <div class="footer-socials">
+          <a href="https://github.com/devifadillah1001" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+          <a href="https://www.instagram.com/dvfdllh_0110?igsh=MXN2eTFrbjVhYTNvZQ==" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+          <a href="https://www.linkedin.com/in/devi-fadillah-a28414428?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+          <a href="mailto:devifadillah419@gmail.com" aria-label="Email"><i class='bx bx-envelope'></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> Devi Fadillah. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <!-- TOMBOL KEMBALI KE ATAS -->
+    <a href="#home" class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
+      <i class='bx bx-up-arrow-alt'></i>
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
